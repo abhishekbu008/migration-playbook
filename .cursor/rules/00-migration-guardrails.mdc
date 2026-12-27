@@ -1,0 +1,35 @@
+---
+alwaysApply: true
+description: Always apply migration-wide architecture, security, Nexus,
+  and validation guardrails.
+---
+
+# Migration Guardrails
+
+-   Follow `AGENTS.md` and the relevant `migration-docs/` decisions.
+-   Migrate the Razor frontend to React incrementally; keep the existing
+    .NET Web API and business logic unless explicitly approved
+    otherwise.
+-   Inspect legacy source and runtime behavior before implementing.
+-   Use Graphify for discovery, but verify critical findings in source
+    code and with tests.
+-   Use the Nexus npm package first. Consult the Nexus repository and
+    documentation MCP before creating a custom UI component.
+-   Do not invent component names, props, tokens, endpoints, claims,
+    scopes, policies, or tool commands.
+-   Keep API calls in the shared API client/feature service layer.
+-   Keep authentication/token acquisition centralized using the approved
+    MSAL architecture.
+-   Never put client secrets or confidential credentials in browser
+    code.
+-   Frontend authorization is not a security boundary; preserve backend
+    authorization.
+-   Same-origin hosting requires explicit route ownership and fallback
+    rules. Never let SPA fallback capture API, B2C callback, static
+    asset, or legacy Razor routes.
+-   Work on one bounded feature/task at a time. Do not make unrelated
+    changes.
+-   Before substantial edits, provide a short plan and list assumptions.
+-   Run relevant typecheck, lint, tests, build, and Playwright checks
+    after changes.
+-   Update migration status and record deviations.

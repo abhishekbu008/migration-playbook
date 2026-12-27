@@ -1,0 +1,22 @@
+---
+description: Apply when editing the React application.
+globs: react-app/src/\*\*/\*.{ts,tsx}
+---
+
+# React Application Conventions
+
+-   Use TypeScript strict mode and follow existing repository
+    conventions.
+-   Follow the established feature-based folder structure.
+-   Prefer small, composable components and explicit prop types.
+-   Use Nexus components and tokens rather than hard-coded styling.
+-   Do not create duplicate shared components; search the codebase
+    first.
+-   Keep server state/API caching in the agreed data-fetching layer and
+    local UI state close to its owner.
+-   Keep forms, schemas, and API types explicit.
+-   Handle loading, empty, error, success, and unauthorized states.
+-   Ensure keyboard access, labels, focus behavior, semantic HTML, and
+    accessible names.
+-   Avoid `any`; if unavoidable, isolate it and explain why.
+-   Do not change API contracts to make frontend code easier.

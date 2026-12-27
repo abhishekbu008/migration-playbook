@@ -1,0 +1,28 @@
+---
+alwaysApply: false
+description: Apply when editing authentication, authorization, API
+  clients, routing, or deployment configuration.
+---
+
+# Authentication and Security Rules
+
+-   Read `migration-docs/05-AUTHENTICATION-AUTHORIZATION.md` before
+    changing auth.
+-   Use the existing Azure AD B2C tenant and approved user flows/custom
+    policies.
+-   For a browser SPA, evaluate MSAL Browser + MSAL React with
+    Authorization Code Flow + PKCE against current Microsoft guidance.
+-   Confirm the SPA app registration, redirect URIs, logout redirect
+    URIs, authority/policy, API scopes, and token audience with the
+    environment owner.
+-   Never embed a client secret in React.
+-   Use MSAL-supported token acquisition and cache behavior; do not
+    hand-roll token refresh.
+-   Attach access tokens only to the intended API audience and scopes.
+-   Do not treat decoded ID tokens as proof of API authorization.
+-   Keep backend authorization authoritative.
+-   Do not log tokens, secrets, passwords, or sensitive claims.
+-   Test login, logout, silent token acquisition, consent/errors,
+    expired sessions, unauthorized API responses, and deep links.
+-   Verify same-origin cookie attributes and proxy behavior if cookies
+    are used by either app.
