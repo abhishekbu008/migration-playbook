@@ -11,7 +11,7 @@ description: Always apply migration-wide architecture, security, Nexus,
     .NET Web API and business logic unless explicitly approved
     otherwise.
 -   Inspect legacy source and runtime behavior before implementing.
--   Use Graphify for discovery, but verify critical findings in source
+-   Use Cursor codebase analysis for discovery, but verify critical findings in source
     code and with tests.
 -   Use the Nexus npm package first. Consult the Nexus repository and
     documentation MCP before creating a custom UI component.

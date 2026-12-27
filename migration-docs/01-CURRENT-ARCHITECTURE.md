@@ -52,9 +52,9 @@ before designing its React replacement.
 -   Login, logout, password reset, profile edit, invitation, MFA,
     external IdPs.
 
-## Graphify workflow
+## Cursor codebase analysis workflow
 
-1.  Discover the installed Graphify MCP/tool interface and its exact
+1.  Discover the installed Cursor codebase analysis MCP/tool interface and its exact
     schema; do not guess commands.
 2.  Confirm the correct repository root and supported file types.
 3.  Generate the graph and save its output/version/configuration.
@@ -64,7 +64,7 @@ before designing its React replacement.
 5.  For each important feature, trace a complete user journey.
 6.  Validate graph findings against source code and runtime browser
     behavior.
-7.  Record graph blind spots and manual findings.
+7.  Record discovery blind spots and manual findings.
 
 ## Required inventories
 
@@ -83,9 +83,9 @@ before designing its React replacement.
 ## Evidence standard
 
 Label every finding as: - Confirmed in source. - Confirmed at runtime. -
-Inferred from graph. - Needs owner confirmation.
+Inferred from code search. - Needs owner confirmation.
 
-Do not present inferred graph relationships as confirmed runtime
+Do not present inferred code relationships as confirmed runtime
 behavior.
 
 ## Exit criteria

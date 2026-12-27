@@ -17,7 +17,7 @@ working slice.
 
 ## Step 2: Analyze legacy implementation
 
-Use Graphify to trace: - Razor pages/views/partials/layouts. -
+Use Cursor codebase analysis to trace: - Razor pages/views/partials/layouts. -
 Controllers/services/validators. - API endpoints and DTOs. -
 Session/TempData/cookies/client storage. - Authorization rules and
 claims. - Client-side scripts and third-party libraries. - Tests and

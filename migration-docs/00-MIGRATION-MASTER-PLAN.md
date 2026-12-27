@@ -30,7 +30,7 @@ required, and operational continuity.
   Identity                            Existing Azure AD B2C tenant and
                                       flows
 
-  Discovery                           Graphify
+  Discovery                           Cursor codebase analysis
 
   Documentation                       Nexus context MCP and Microsoft
                                       Learn MCP
@@ -66,7 +66,7 @@ required, and operational continuity.
 
 ### Phase 1 --- Razor discovery
 
--   Run Graphify over Razor application.
+-   Run Cursor codebase analysis over Razor application.
 -   Inventory routes, pages, layouts, partials, controllers/services,
     APIs, state, validations, permissions, scripts, integrations, and
     workflows.

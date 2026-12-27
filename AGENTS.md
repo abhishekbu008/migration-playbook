@@ -23,7 +23,7 @@ and user workflows unless an approved decision says otherwise.
     code.
 2.  Read applicable migration documentation and the relevant Cursor
     skill.
-3.  Use Graphify to discover relationships where available; verify
+3.  Use Cursor codebase analysis to discover relationships where available; verify
     important findings in source and at runtime.
 4.  For Nexus UI, inspect the installed package and Nexus
     repository/documentation before choosing or creating a component.
@@ -81,7 +81,7 @@ and user workflows unless an approved decision says otherwise.
 
 -   Discover actual tool names and schemas from the connected MCP
     server; do not guess.
--   Graphify: architecture/dependency/workflow discovery.
+-   Cursor codebase analysis: architecture/dependency/workflow discovery.
 -   Nexus context/documentation MCP: current component API, tokens,
     patterns, accessibility and usage guidance.
 -   Microsoft Learn MCP: current MSAL, Azure AD B2C, OAuth/OIDC, ASP.NET

@@ -4,7 +4,7 @@ Feature: \[NAME\] Razor route(s): \[ROUTES\]
 
 Analysis only; do not edit code.
 
--   Use Graphify to identify the feature subgraph and verify key
+-   Use Cursor's codebase indexing/search, symbol/reference navigation, and agent exploration to identify the feature-related code paths and verify key
     relationships in source.
 -   Inspect pages, partials, layouts, scripts, controllers/services,
     validators, API endpoints/DTOs, state, auth, roles, and tests.
